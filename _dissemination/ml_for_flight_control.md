@@ -34,7 +34,7 @@ A run-time safety monitor supervises every flight and returns control to the cla
 <div id="flight-control" class="article-figure">
   <img src="{{ site.baseUrl }}/images/dissemination/flight-control.png" alt="he reinforcement learning loop of the project. The PPO algorithm trains the policy network in a flight simulator, using the state and reward of the UAV model.
 ">
-  <p><em>Figure 1: he reinforcement learning loop of the project. The PPO algorithm trains the policy network in a flight simulator, using the state and reward of the UAV model.
+  <p><em>Figure 1: The reinforcement learning loop of the project. The PPO algorithm trains the policy network in a flight simulator, using the state and reward of the UAV model.
 </em></p>
 </div>
 <h2>
