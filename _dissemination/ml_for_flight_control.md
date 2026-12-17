@@ -49,7 +49,6 @@ Contributions to the working groups
 	Open release and contact
 </h2>
 <p>
-	Open release and contact
 	The simulation environment, the trained policies, and the flight records will be released under open licences. Members of the Action who would like to fly their own methods on our UAV are welcome to contact us.
 	The project is funded by TÜBİTAK under grant 226M617. 
 </p>
